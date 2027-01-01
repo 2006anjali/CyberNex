@@ -418,15 +418,6 @@ const [serviceError, setServiceError] = useState("");
                 setPage(item);
               }}
             >
-              {item === "Dashboard"
-                ? "â–¦"
-                : item === "Network Scanner"
-                ? "âŒ•"
-                : item === "Vulnerabilities"
-                ? "â—ˆ"
-                : item === "Scan History"
-                ? "â–¤"
-                : "â–§"}{" "}
               {item}
             </a>
           ))}
@@ -1210,6 +1201,7 @@ const [serviceError, setServiceError] = useState("");
 }
 
 export default App;
+
 
 
 
