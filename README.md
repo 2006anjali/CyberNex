@@ -13,6 +13,12 @@ CyberNex is a web-based network security assessment platform built to scan TCP p
 - **Security Reports:** Review scan summaries and assessment findings.
 - **PDF Export:** Print or save assessment reports as PDF.
 
+## Screenshots
+
+### CyberNex Dashboard
+
+![CyberNex Dashboard](screenshots/dashboard.png)
+
 ## Technology Stack
 
 | Component | Technology |
@@ -140,4 +146,5 @@ GitHub: [2006anjali](https://github.com/2006anjali)
 ## License
 
 This project is available for educational and portfolio purposes.
+
 
