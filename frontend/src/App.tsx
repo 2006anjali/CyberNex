@@ -285,7 +285,7 @@ const [serviceError, setServiceError] = useState("");
       ) ||
       selectedPorts.length > 100
     ) {
-      setScanError("Enter between 1 and 100 valid ports (1â€“65535).");
+      setScanError("Enter between 1 and 100 valid ports (1-65535).");
       return;
     }
 
@@ -443,7 +443,7 @@ const [serviceError, setServiceError] = useState("");
           </div>
 
           <a className="nav-item" href="#">
-            âš™ Settings
+            Settings
           </a>
         </div>
       </aside>
@@ -908,7 +908,7 @@ const [serviceError, setServiceError] = useState("");
               scanHistory.map((scan) => (
                 <section className="panel" key={`details-${scan.id}`}>
                   <span className="eyebrow">
-                    SCAN #{scan.id} Â· PORT DETAILS
+                    SCAN #{scan.id} - PORT DETAILS
                   </span>
 
                   <h3>
@@ -1193,7 +1193,7 @@ const [serviceError, setServiceError] = useState("");
 
         <footer>
           <span>CyberNex Security Platform</span>
-          <span>Development Preview Â· Version 1.0.0</span>
+          <span>Development Preview - Version 1.0.0</span>
         </footer>
       </main>
     </div>
